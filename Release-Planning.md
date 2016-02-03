@@ -1,4 +1,3 @@
-# Release Planning
 ## Project Part 4
 ### User Stories
 ### Use Cases
