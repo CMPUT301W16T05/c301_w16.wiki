@@ -1,4 +1,3 @@
-# Glossary and Information Sources
 ## Glossary of Terms
 ## Information Sources
 ## License
