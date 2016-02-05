@@ -1,9 +1,4 @@
 ## User Stories
-1. 
-
-...
-
-## Use Cases
 **Things**
 
 _US 01.01.01_ -
@@ -30,20 +25,42 @@ As an owner or borrower, I want a thing to have a status of one of: available, b
 
 _US 03.01.01_ -
 As a user, I want a profile with a unique username and my contact information.
+* try with unique username and all fields filled in correctly
+* try with a username already in use
+* try with a blank field
+* try entering a non-numeric value in a numeric field (phone number, postal code)
+* try entering an invalid number of digits in a numeric field
+* try with contact information that matches an existing user, but a new, unique user name
 
 _US 03.02.01_ -
 As a user, I want to edit the contact information in my profile.
+* try an edit where all fields keep valid values
+* try changing to a username already in use
+* try clearing a field
+* try entering a non-numeric value in a numeric field (phone number, postal code)
+* try changing to an invalid number of digits in a numeric field
+* try changing contact information to match an existing user
 
 _US 03.03.01_ -
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+* try an existing username
+* try a username that doesn't exist
+* try your own username
 
 **Searching**
 
 _US 04.01.01_ -
 As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
+* try keywords that match at least one item not already borrowed
+* try specifying nothing
+* try specifying nonsense words
+* try specifying highly non-descriptive words, such as "a", "the", "of"
 
 _US 04.02.01_ -
 As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
+* try a set of search results that contains more than one item
+* try a search that matches nothing in the system
+* try a search that would only retrieve items that are already borrowed
 
 **Bidding**
 
@@ -85,3 +102,8 @@ As an owner, I want to set a borrowed thing to be available when it is returned.
 
 _US 08.01.01_ -
 As an owner, I want to define new things while offline, and push the additions once I get connectivity.
+* try defining a thing according to requirements
+* try defining a thing invalidly
+* try regaining connectivity only very briefly, before losing it again
+
+## Use Cases
