@@ -293,3 +293,19 @@ Trigger: User selects the appropriate button in the Item View to display borrowe
 Postcondition: The items owned by another user, but borrowed by the current User, will be displayed over the default Item view.
 
 Exceptions: No items exist in the view.
+
+**US 06.02.01**
+
+Name: seeBorrowed_FromMe
+
+Actors: Logged-in user (primary), Server, Secondary user
+
+Goal: Out of Things involved with the user (primary), view all my Things with status set to borrowed.
+
+Precondition: User must be logged in. User must be in the items view. User must have an item being borrowed.
+
+Trigger: User selects the appropriate button in the Item View to display borrowed items.
+
+Postcondition: The items owned by primary user, but borrowed by the current User, will be displayed over the default Item view. 
+
+Exceptions: No items exist in the view.
