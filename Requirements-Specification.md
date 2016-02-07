@@ -388,6 +388,30 @@ _Exceptions_:
 
 1. If there are no matching Things, display a message like, "Your search has returned no results."
 
+###Bidding
+
+**US 05.01.01**
+
+_Name_:
+_Actors_:
+_Goal_:
+_Precondition_:
+_Trigger_:
+_Postcondition_:
+_Exceptions_:
+
+**US 05.02.01**
+
+**US 05.03.01**
+
+**US 05.04.01**
+
+**US 05.05.01**
+
+**US 05.06.01**
+
+**US 05.07.01**
+
 ###Borrowing
 
 **US 06.01.01**
