@@ -392,25 +392,78 @@ _Exceptions_:
 
 **US 05.01.01**
 
-_Name_:
-_Actors_:
-_Goal_:
-_Precondition_:
-_Trigger_:
-_Postcondition_:
-_Exceptions_:
+_Name_: PlaceBidOnAvailableThing  
+_Actors_: Logged-in user (primary), Server  
+_Goal_:  
+_Precondition_:  
+_Trigger_:  
+_Postcondition_:  
+_Exceptions_:  
 
 **US 05.02.01**
 
+_Name_: PlaceBidOnAvailableThing  
+_Actors_: Logged-in user (primary), Server  
+_Goal_:  
+_Precondition_:  
+_Trigger_:  
+_Postcondition_:  
+_Exceptions_:  
+
+
 **US 05.03.01**
+
+_Name_: PlaceBidOnAvailableThing  
+_Actors_: Logged-in user (primary), Server  
+_Goal_:  
+_Precondition_:  
+_Trigger_:  
+_Postcondition_:  
+_Exceptions_:  
+
 
 **US 05.04.01**
 
+_Name_: PlaceBidOnAvailableThing  
+_Actors_: Logged-in user (primary), Server  
+_Goal_:  
+_Precondition_:  
+_Trigger_:  
+_Postcondition_:  
+_Exceptions_:  
+
+
 **US 05.05.01**
+
+_Name_: PlaceBidOnAvailableThing  
+_Actors_: Logged-in user (primary), Server  
+_Goal_:  
+_Precondition_:  
+_Trigger_:  
+_Postcondition_:  
+_Exceptions_:  
+
 
 **US 05.06.01**
 
+_Name_: PlaceBidOnAvailableThing  
+_Actors_: Logged-in user (primary), Server  
+_Goal_:  
+_Precondition_:  
+_Trigger_:  
+_Postcondition_:  
+_Exceptions_:  
+
+
 **US 05.07.01**
+
+_Name_: PlaceBidOnAvailableThing  
+_Actors_: Logged-in user (primary), Server  
+_Goal_:  
+_Precondition_:  
+_Trigger_:  
+_Postcondition_:  
+_Exceptions_:  
 
 ###Borrowing
 
