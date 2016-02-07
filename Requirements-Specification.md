@@ -303,13 +303,13 @@ _Exceptions_:
 
 _Name_: AddMyProfile
 
-_Actors_: Logged-in user (primary)
+_Actors_: User (primary)
 
 _Goal_: Store contact information and username (unique) for user
 	
-_Precondition_: User is logged in.
+_Precondition_: User is logged in
 
-_Trigger_: It is the user's first time using the system
+_Trigger_: It is the User's first time using the system
 
 _Postcondition_: User profile created
 
@@ -319,9 +319,9 @@ _Exceptions_:
 
 _Name_: EditMyProfile
 	
-_Actors_: Logged-in User (primary)
+_Actors_: User (primary)
 	
-_Goal_: User changes their contact information.
+_Goal_: User changes their contact information
 	
 _Precondition_: User is logged in, and has already created profile
 
@@ -338,9 +338,9 @@ _Exceptions_:
 
 _Name_: GetUserForThing
 
-_Actors_: Logged-in user (primary)
+_Actors_: User (primary)
 
-_Goal_: User retrieves and shows contact information corresponding to a selected Thing.
+_Goal_: User retrieves and shows contact information corresponding to a selected Thing
 
 _Precondition_: User is logged in.  User is viewing an Item Profile.
 
@@ -356,36 +356,37 @@ _Exceptions_:
 
 _Name_: SearchByKeywords
 	
-_Actors_: Logged-in User (primary)
+_Actors_: Borrower (primary)
 	
-_Goal_: View all things not currently borrowed with descriptions containing all keywords.
+_Goal_: View all things not currently borrowed with descriptions containing all keywords
 	
-_Precondition_: User is logged in.  User knows keywords they will search for.
+_Precondition_: Borrower is logged in.  Borrower knows keywords they will search for.
 
-_Trigger_: User chooses the "Search" option on the Home screen, enters 1 or more keywords, and presses ENTER/Search.
+_Trigger_: Borrower chooses the "Search" option on the Home screen, enters 1 or more keywords, and presses ENTER/Search
 	
-_Postcondition_: Any matching Things are displayed in a list.
+_Postcondition_: On success, list of any matching Things retrieved
+	
+_Exceptions_:
+
+1. If the Borrower enters nothing, display a message that the search field is empty, and do not proceed with search.
+
+**US 04.02.01**
+
+_Name_: ViewSearchResults
+	
+_Actors_: Borrower (primary)
+	
+_Goal_: Display items matching search that are not currently borrowed, with their description, owner username, and status
+
+_Precondition_: Borrower has performed a valid search as per US 04.01.01
+
+_Trigger_: Search (Elasticsearch?) returns some Things that are not borrowed
+	
+_Postcondition_: On success, list of matching Things with required information displayed
 	
 _Exceptions_:
 
 1. If there are no matching Things, display a message like, "Your search has returned no results."
-2. If the User enters nothing, display a message that the search field is empty, and do not proceed with search.
-
-**US 04.02.01**
-
-_Name_: 
-	
-_Actors_:
-	
-_Goal_:
-	
-_Precondition_:
-
-_Trigger_:
-	
-_Postcondition_:
-	
-_Exceptions_:
 
 ###Borrowing
 
@@ -443,16 +444,18 @@ _Exceptions_: Communication error between users, status updating issues, removin
 
 **US 08.01.01**
 
-_Name_: 
+_Name_: AddAThingOffline
 	
-_Actors_:
+_Actors_: Owner (primary)
 	
-_Goal_:
+_Goal_: Owner defines a new Thing while offline, which is pushed once connectivity is regained
 	
-_Precondition_:
+_Precondition_: Owner selects "Items" on the Home screen, then "+", then fills in Thing's information.  There is no internet connection.
 
-_Trigger_:
+_Trigger_: Owner presses "Save"
 	
-_Postcondition_:
+_Postcondition_: On success, new thing is saved locally on the device, and is pushed to the server once an internet connection is found.
 	
 _Exceptions_:
+
+1. So many offline additions have been made that there is no more space to save more.  Do not save and display an error message.
