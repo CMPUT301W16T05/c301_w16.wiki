@@ -1,29 +1,35 @@
 ## User Stories
-**Things**
+###Things
 
-_US 01.01.01_ -
+**US 01.01.01**
+
 As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
 
-_US 01.02.01_ -
+**US 01.02.01**
+
 As an owner, I want to view a list of all my things, and their descriptions and statuses.
 
-_US 01.03.01_ -
+**US 01.03.01**
+
 As an owner, I want to view one of my things, its description and status.
 
-_US 01.04.01_ -
+**US 01.04.01**
+
 As an owner, I want to edit a thing in my things.
 
-_US 01.05.01_ -
+**US 01.05.01**
+
 As an owner, I want to delete a thing in my things.
 
-**Status**
+###Status
 
-_US 02.01.01_ -
+**US 02.01.01**
 As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.
 
-**User profile**
+###User profile
 
-_US 03.01.01_ -
+**US 03.01.01**
+
 As a user, I want a profile with a unique username and my contact information.
 * try with unique username and all fields filled in correctly
 * try with a username already in use
@@ -32,7 +38,8 @@ As a user, I want a profile with a unique username and my contact information.
 * try entering an invalid number of digits in a numeric field
 * try with contact information that matches an existing user, but a new, unique user name
 
-_US 03.02.01_ -
+**US 03.02.01**
+
 As a user, I want to edit the contact information in my profile.
 * try an edit where all fields keep valid values
 * try changing to a username already in use
@@ -41,66 +48,80 @@ As a user, I want to edit the contact information in my profile.
 * try changing to an invalid number of digits in a numeric field
 * try changing contact information to match an existing user
 
-_US 03.03.01_ -
+**US 03.03.01**
+
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 * try an existing username
 * try a username that doesn't exist
 * try your own username
 
-**Searching**
+###Searching
 
-_US 04.01.01_ -
+**US 04.01.01**
+
 As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
 * try keywords that match at least one item not already borrowed
 * try specifying nothing
 * try specifying nonsense words
 * try specifying highly non-descriptive words, such as "a", "the", "of"
 
-_US 04.02.01_ -
+**US 04.02.01**
+
 As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
 * try a set of search results that contains more than one item
 * try a search that matches nothing in the system
 * try a search that would only retrieve items that are already borrowed
 
-**Bidding**
+###Bidding
 
-_US 05.01.01_ -
+**US 05.01.01**
+
 As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).
 
-_US 05.02.01_ -
+**US 05.02.01**
+
 As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
 
-_US 05.03.01_ -
+**US 05.03.01**
+
 As an owner, I want to be notified of a bid.
 
-_US 05.04.01_ -
+**US 05.04.01**
+
 As an owner, I want to view a list of my things with bids.
 
-_US 05.05.01_ -
+**US 05.05.01**
+
 As an owner, I want to view the bids on one of my things.
 
-_US 05.06.01_ -
+**US 05.06.01**
+
 As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)
 
-_US 05.07.01_ -
+**US 05.07.01**
+
 As an owner, I want to decline a bid on one of my things.
 
-**Borrowing**
+###Borrowing
 
-_US 06.01.01_ -
+**US 06.01.01**
+
 As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.
 
-_US 06.02.01_ -
+**US 06.02.01**
+
 As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.
 
-**Returning**
+###Returning
 
-_US 07.01.01_ -
+**US 07.01.01**
+
 As an owner, I want to set a borrowed thing to be available when it is returned.
 
-**Offline behavior**
+###Offline behaviour
 
-_US 08.01.01_ -
+**US 08.01.01**
+
 As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 * try defining a thing according to requirements
 * try defining a thing invalidly
@@ -276,55 +297,156 @@ _Postcondition_:
 
 _Exceptions_:
 
+###User Profile
+
+**US 03.01.01**
+
+_Name_: 
+	
+_Actors_:
+	
+_Goal_:
+	
+_Precondition_:
+
+_Trigger_:
+	
+_Postcondition_:
+	
+_Exceptions_:
+
+**US 03.02.01**
+
+_Name_: 
+	
+_Actors_:
+	
+_Goal_:
+	
+_Precondition_:
+
+_Trigger_:
+	
+_Postcondition_:
+	
+_Exceptions_:
+
+**US 03.03.01**
+
+_Name_: 
+	
+_Actors_:
+	
+_Goal_:
+	
+_Precondition_:
+
+_Trigger_:
+	
+_Postcondition_:
+	
+_Exceptions_:
+
+###Searching
+
+**US 04.01.01**
+
+_Name_: 
+	
+_Actors_:
+	
+_Goal_:
+	
+_Precondition_:
+
+_Trigger_:
+	
+_Postcondition_:
+	
+_Exceptions_:
+
+**US 04.02.01**
+
+_Name_: 
+	
+_Actors_:
+	
+_Goal_:
+	
+_Precondition_:
+
+_Trigger_:
+	
+_Postcondition_:
+	
+_Exceptions_:
+
 ###Borrowing
 
 **US 06.01.01**
 
-Name: seeBorrowed_FromOthers
+_Name_: seeBorrowed_FromOthers
 
-Actors: Logged-in user (primary), Server, Secondary user 
+_Actors_: Logged-in user (primary), Server, Secondary user 
 
-Goal: Out of Things involved with the user (primary), view all Things borrowed from other users.
+_Goal_: Out of Things involved with the user (primary), view all Things borrowed from other users.
 
-Precondition: User must be logged in. User must be in Items view. User must have borrowed an item.
+_Precondition_: User must be logged in. User must be in Items view. User must have borrowed an item.
 
-Trigger: User selects the appropriate button in the Item View to display borrowed items.
+_Trigger_: User selects the appropriate button in the Item View to display borrowed items.
 
-Postcondition: The items owned by another user, but borrowed by the current User, will be displayed over the default Item view.
+_Postcondition_: The items owned by another user, but borrowed by the current User, will be displayed over the default Item view.
 
-Exceptions: No items exist in the view.
+_Exceptions_: No items exist in the view.
 
 **US 06.02.01**
 
-Name: seeBorrowed_FromMe
+_Name_: seeBorrowed_FromMe
 
-Actors: Logged-in user (primary), Server, Secondary user
+_Actors_: Logged-in user (primary), Server, Secondary user
 
-Goal: Out of Things involved with the user (primary), view all my Things with status set to borrowed.
+_Goal_: Out of Things involved with the user (primary), view all my Things with status set to borrowed.
 
-Precondition: User must be logged in. User must be in the items view. User must have an item being borrowed.
+_Precondition_: User must be logged in. User must be in the items view. User must have an item being borrowed.
 
-Trigger: User selects the appropriate button in the Item View to display borrowed items.
+_Trigger_: User selects the appropriate button in the Item View to display borrowed items.
 
-Postcondition: The items owned by primary user, but borrowed by the current User, will be displayed over the default Item view. 
+_Postcondition_: The items owned by primary user, but borrowed by the current User, will be displayed over the default Item view. 
 
-Exceptions: No items exist in the view.
+_Exceptions_: No items exist in the view.
 
 ###Returning
 
 **US 07.01.01**
 
-Name: ItemReturned
+_Name_: ItemReturned
 
-Actors: Logged-in user (primary), Server, Secondary user
+_Actors_: Logged-in user (primary), Server, Secondary user
 
-Goal: To set an Thing owned by the primary User to available from borrowed upon Thing return.
+_Goal_: To set an Thing owned by the primary User to available from borrowed upon Thing return.
 
-Precondition: User must be logged in. An owned Thing must be borrowed.
+_Precondition_: User must be logged in. An owned Thing must be borrowed.
 
-Trigger: Secondary user releases a borrowed item.
+_Trigger_: Secondary user releases a borrowed item.
 
-Postcondition: Primary user has owned Thing status change from borrowed to available. Secondary user loses access to the item.
+_Postcondition_: Primary user has owned Thing status change from borrowed to available. Secondary user loses access to the item.
 
-Exceptions: Communication error between users, status updating issues, removing a Thing from the borrower’s list of Things.
+_Exceptions_: Communication error between users, status updating issues, removing a Thing from the borrower’s list of Things.
 
+###Offline behaviour
+
+**US 08.01.01**
+
+_Name_: 
+	
+_Actors_:
+	
+_Goal_:
+	
+_Precondition_:
+
+_Trigger_:
+	
+_Postcondition_:
+	
+_Exceptions_:
