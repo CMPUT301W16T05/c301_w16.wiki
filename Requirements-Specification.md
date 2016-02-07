@@ -301,35 +301,37 @@ _Exceptions_:
 
 **US 03.01.01**
 
-_Name_: 
-	
-_Actors_:
-	
-_Goal_:
-	
-_Precondition_:
+_Name_: AddMyProfile
 
-_Trigger_:
+_Actors_: Logged-in user (primary)
+
+_Goal_: Store contact information and username (unique) for user
 	
-_Postcondition_:
-	
-_Exceptions_:
+_Precondition_: User is logged in
+
+_Trigger_: It is the user's first time using the system
+
+_Postcondition_: User profile created
+
+_Exceptions_: 
 
 **US 03.02.01**
 
-_Name_: 
+_Name_: EditMyProfile
 	
-_Actors_:
+_Actors_: Logged-in User (primary)
 	
-_Goal_:
+_Goal_: User changes their contact information
 	
-_Precondition_:
+_Precondition_: User is logged in, and has already created profile
 
-_Trigger_:
+_Trigger_: User chooses "Profile" on Home screen, then selects "Edit"
 	
-_Postcondition_:
+_Postcondition_: On success, new User profile details saved
 	
-_Exceptions_:
+_Exceptions_: 
+1. If user leaves mandatory field blank, do not proceed and display a prompt to fill in missing information
+2. If user enters invalidly formatted details (e.g. non 10-digit phone number) do not proceed and display a prompt to correct the invalid information
 
 **US 03.03.01**
 
