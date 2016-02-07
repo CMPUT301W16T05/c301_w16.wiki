@@ -275,3 +275,21 @@ _Postcondition_:
 	Accepting a big will change status to borrowed.
 
 _Exceptions_:
+
+### Borrowing
+
+**US 06.01.01**
+
+Name: seeBorrowed_FromOthers
+
+Actors: Logged-in user (primary), Server, Secondary user 
+
+Goal: Out of Things involved with the user (primary), view all Things borrowed from other users.
+
+Precondition: User must be logged in. User must be in Items view. User must have borrowed an item.
+
+Trigger: User selects the appropriate button in the Item View to display borrowed items.
+
+Postcondition: The items owned by another user, but borrowed by the current User, will be displayed over the default Item view.
+
+Exceptions: No items exist in the view.
