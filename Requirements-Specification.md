@@ -312,7 +312,7 @@ Exceptions: No items exist in the view.
 
 ###Returning
 
-_US 07.01.01_
+**US 07.01.01**
 
 Name: ItemReturned
 
