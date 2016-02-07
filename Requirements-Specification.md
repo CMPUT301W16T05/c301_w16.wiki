@@ -276,7 +276,7 @@ _Postcondition_:
 
 _Exceptions_:
 
-### Borrowing
+###Borrowing
 
 **US 06.01.01**
 
@@ -309,3 +309,20 @@ Trigger: User selects the appropriate button in the Item View to display borrowe
 Postcondition: The items owned by primary user, but borrowed by the current User, will be displayed over the default Item view. 
 
 Exceptions: No items exist in the view.
+
+###Returning
+
+Name: ItemReturned
+
+Actors: Logged-in user (primary), Server, Secondary user
+
+Goal: To set an Thing owned by the primary User to available from borrowed upon Thing return.
+
+Precondition: User must be logged in. An owned Thing must be borrowed.
+
+Trigger: Secondary user releases a borrowed item.
+
+Postcondition: Primary user has owned Thing status change from borrowed to available. Secondary user loses access to the item.
+
+Exceptions: Communication error between users, status updating issues, removing a Thing from the borrower’s list of Things.
+
