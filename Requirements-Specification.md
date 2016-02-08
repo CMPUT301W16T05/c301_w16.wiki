@@ -521,39 +521,6 @@ bid.
 
 _Exceptions_: No bids available on item.
 
-###Borrowing
-
-**US 06.01.01**
-
-_Name_: seeBorrowed_FromOthers
-
-_Actors_: Logged-in user (primary), Server, Secondary user 
-
-_Goal_: Out of Things involved with the user (primary), view all Things borrowed from other users.
-
-_Precondition_: User must be logged in. User must be in Items view. User must have borrowed an item.
-
-_Trigger_: User selects the appropriate button in the Item View to display borrowed items.
-
-_Postcondition_: The items owned by another user, but borrowed by the current User, will be displayed over the default Item view.
-
-_Exceptions_: No items exist in the view.
-
-**US 06.02.01**
-
-_Name_: seeBorrowed_FromMe
-
-_Actors_: Logged-in user (primary), Server, Secondary user
-
-_Goal_: Out of Things involved with the user (primary), view all my Things with status set to borrowed.
-
-_Precondition_: User must be logged in. User must be in the items view. User must have an item being borrowed.
-
-_Trigger_: User selects the appropriate button in the Item View to display borrowed items.
-
-_Postcondition_: The items owned by primary user, but borrowed by the current User, will be displayed over the default Item view. 
-
-_Exceptions_: No items exist in the view.
 
 ###Returning
 
