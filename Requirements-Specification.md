@@ -313,7 +313,20 @@ _Trigger_: It is the User's first time using the system
 
 _Postcondition_: User profile created
 
+_Basic Flow_:
+
+1. User opens app the app from the launchpad, having not created a profile in the past
+2. System displays profile creation page
+3. User fills out their profile details and presses "Save"
+4. System saves information and returns User to Home screen
+
 _Exceptions_: 
+
+ 3) If user fails to fill in all required fields or gives an invalid input
+
+ 3.1) System displays an error
+
+ 3.2) System returns to step 2
 
 **US 03.02.01**
 
