@@ -322,11 +322,9 @@ _Basic Flow_:
 
 _Exceptions_: 
 
- 3) If user fails to fill in all required fields or gives an invalid input
-
- 3.1) System displays an error
-
- 3.2) System returns to step 2
+* 3) If user fails to fill in all required fields or gives an invalid input
+ * 3.1) System displays an error
+ * 3.2) System returns to step 2
 
 **US 03.02.01**
 
@@ -341,11 +339,19 @@ _Precondition_: User is logged in, and has already created profile
 _Trigger_: User chooses "Profile" on Home screen, then selects "Edit"
 	
 _Postcondition_: On success, new User profile details saved
+
+_Basic Flow_:
+
+1. User selects "Profile" on Home screen
+2. System displays profile edit page with User's saved details
+3. User edits their profile details and presses "Save"
+4. System saves information and returns User to Home screen
 	
 _Exceptions_: 
 
-1. If user leaves mandatory field blank, do not proceed and display a prompt to fill in missing information
-2. If user enters invalidly formatted details (e.g. non 10-digit phone number), do not proceed and display a prompt to correct the invalid information
+* 3) If user leaves a field blank or gives an invalid input
+ * 3.1) System displays an error
+ * 3.2) System returns to step 2
 
 **US 03.03.01**
 
