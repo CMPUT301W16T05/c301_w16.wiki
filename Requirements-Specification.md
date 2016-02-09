@@ -307,9 +307,9 @@ _Actors_: User (primary)
 
 _Goal_: Store contact information and username (unique) for user
 	
-_Precondition_: User is logged in
+_Precondition_: User is logged in and does not have a profile saved
 
-_Trigger_: It is the User's first time using the system
+_Trigger_: User opens app from launcher
 
 _Postcondition_: User profile created
 
@@ -317,7 +317,7 @@ _Basic Flow_:
 
 1. User opens app the app from the launchpad, having not created a profile in the past
 2. System displays profile creation page
-3. User fills out their profile details and presses "Save"
+3. User fills out their profile details in the fields and presses "Save"
 4. System saves information and returns User to Home screen
 
 _Exceptions_: 
@@ -334,9 +334,9 @@ _Actors_: User (primary)
 	
 _Goal_: User changes their contact information
 	
-_Precondition_: User is logged in, and has already created profile
+_Precondition_: User is logged in, has already created profile, and desires to change their profile.  User has selected "Profile" on the Home screen.
 
-_Trigger_: User chooses "Profile" on Home screen, then selects "Edit"
+_Trigger_: User selects "Edit" on their profile page
 	
 _Postcondition_: On success, new User profile details saved
 
@@ -345,7 +345,7 @@ _Basic Flow_:
 1. User selects "Profile" on Home screen
 2. System displays profile edit page with User's saved details
 3. User edits their profile details and presses "Save"
-4. System saves information and returns User to Home screen
+4. System saves information and returns User to Profile screen
 	
 _Exceptions_: 
 
@@ -384,9 +384,9 @@ _Actors_: Borrower (primary)
 	
 _Goal_: Retrieve a list of all things not currently borrowed with descriptions containing all keywords
 	
-_Precondition_: Borrower is logged in.  Borrower knows keywords they will search for.
+_Precondition_: Borrower is logged in.  Borrower knows keywords they will search for.  Borrower is viewing the Search screen. 
 
-_Trigger_: Borrower chooses the "Search" option on the Home screen, enters 1 or more keywords, and presses ENTER/Search
+_Trigger_: Borrower enters one or more keywords, then presses ENTER/Search
 	
 _Postcondition_: On success, list of any matching Things retrieved
 
@@ -413,9 +413,9 @@ _Goal_: Display items matching search that are not currently borrowed, with thei
 
 _Precondition_: Borrower has performed a valid search as per US 04.01.01
 
-_Trigger_: Search (Elasticsearch?) returns some Things that are not borrowed
+_Trigger_: Search (Elasticsearch?) returns some Thing(s) that is/are not borrowed
 	
-_Postcondition_: On success, list of matching Things with required information displayed
+_Postcondition_: On success, list of matching Thing(s) with required information displayed
 
 _Basic Flow_:
 
