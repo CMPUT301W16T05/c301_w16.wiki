@@ -322,7 +322,7 @@ _Basic Flow_:
 
 _Exceptions_: 
 
-* 3) If user fails to fill in all required fields or gives an invalid input
+* 3) If User fails to fill in all required fields or gives an invalid input
  * 3.1) System displays an error
  * 3.2) System returns to step 2
 
@@ -349,7 +349,7 @@ _Basic Flow_:
 	
 _Exceptions_: 
 
-* 3) If user leaves a field blank or gives an invalid input
+* 3) If User leaves a field blank or gives an invalid input
  * 3.1) System displays an error
  * 3.2) System returns to step 2
 
@@ -367,6 +367,11 @@ _Trigger_: User clicks "Username", in the text "Owned by _Username_"
 
 _Postcondition_: Contact information for that Thing displayed
 
+_Basic Flow_:
+
+1. User selects clickable owner's username on an item's profile page
+2. System displays the public profile page of the owner of the item
+
 _Exceptions_:
 
 ###Searching
@@ -377,17 +382,26 @@ _Name_: SearchByKeywords
 	
 _Actors_: Borrower (primary)
 	
-_Goal_: View all things not currently borrowed with descriptions containing all keywords
+_Goal_: Retrieve a list of all things not currently borrowed with descriptions containing all keywords
 	
 _Precondition_: Borrower is logged in.  Borrower knows keywords they will search for.
 
 _Trigger_: Borrower chooses the "Search" option on the Home screen, enters 1 or more keywords, and presses ENTER/Search
 	
 _Postcondition_: On success, list of any matching Things retrieved
+
+_Basic Flow_:
+
+1. Borrower selects "Search" on the Home screen, or chooses to return to the Search page from a previous search
+2. System displays Search page to User
+3. Borrower enters keyword(s) into the search bar
+4. System retrieves a list of all things not currently borrowed with descriptions containing the keyword(s)
 	
 _Exceptions_:
 
-1. If the Borrower enters nothing, display a message that the search field is empty, and do not proceed with search.
+* 3) If Borrower enters nothing in the search field but presses ENTER/Search
+ * 3.1) System displays an error
+ * 3.2) System returns to step 2
 
 **US 04.02.01**
 
@@ -402,10 +416,18 @@ _Precondition_: Borrower has performed a valid search as per US 04.01.01
 _Trigger_: Search (Elasticsearch?) returns some Things that are not borrowed
 	
 _Postcondition_: On success, list of matching Things with required information displayed
+
+_Basic Flow_:
+
+1. US 04.01.01 executed
+2. System displays list of search results
+3. Borrower views search results
 	
 _Exceptions_:
 
-1. If there are no matching Things, display a message like, "Your search has returned no results."
+* 1) If there are no matching Things
+ * 1.1) display a message like, "Your search has returned no results."
+ * 1.2) allow Borrower to perform another search as per US 04.01.01
 
 ###Bidding
 
@@ -569,12 +591,22 @@ _Actors_: Owner (primary)
 	
 _Goal_: Owner defines a new Thing while offline, which is pushed once connectivity is regained
 	
-_Precondition_: Owner selects "Items" on the Home screen, then "+", then fills in Thing's information.  There is no internet connection.
+_Precondition_: Owner knows the Thing they would like to add and its details.  Owner has selected "Items" on the Home screen, then "+", then filled in the Thing's information.  There is no internet connection.
 
 _Trigger_: Owner presses "Save"
 	
-_Postcondition_: On success, new thing is saved locally on the device, and is pushed to the server once an internet connection is found.
+_Postcondition_: On success, new Thing is saved locally on the device, and is pushed to the server once an internet connection is found.
+
+_Basic Flow_:
+
+1. Owner selects "Items" on the Home screen, then "+", fills in the Thing's information, and presses "Save"
+2. System caches Owner's addition
+3. System monitors for internet connection to return, in the meantime allowing the Owner to use the app with offline functionality
+4. System pushes changes to the server when the network connection returns
+5. Others can now view and bid on the Owner's Thing
 	
 _Exceptions_:
 
-1. So many offline additions have been made that there is no more space to save more.  Do not save and display an error message.
+* 2) If enough offline additions have been made that the cache is full
+ * 2.1) do not save and display an error message
+ * 2.2) return to Home
