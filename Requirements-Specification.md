@@ -62,15 +62,15 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
 * try keywords that match at least one item not already borrowed
 * try specifying nothing
-* try specifying nonsense words
-* try specifying highly non-descriptive words, such as "a", "the", "of"
+* try specifying nonsense words/words that match nothing
+* try specifying only non-alphabetic characters
 
 **US 04.02.01**
 
 As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
 * try a set of search results that contains more than one item
 * try a search that matches nothing in the system
-* try a search that would only retrieve items that are already borrowed
+* try a search whose results are reduced because at least one matching item is borrowed
 
 ###Bidding
 
