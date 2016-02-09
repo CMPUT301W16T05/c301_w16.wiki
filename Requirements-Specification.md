@@ -164,7 +164,7 @@ _Exceptions_:
 **US 01.01.02**
 
 _Name_: 
-	SeeAllThings
+	SeeAllMyThings
 
 _Actors_:
 	Logged-in user (primary)
