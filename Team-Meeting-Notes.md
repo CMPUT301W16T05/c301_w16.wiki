@@ -1,3 +1,26 @@
+## Meeting #2 - Feb. 9, 2016  
+Attendance: Robin, Satyen, Alex, Hailey  
+###Notes:  
+TA Approves Chicken Theme.  
+Keep test within code. Provide link to the test file on the wiki.  
+All tests must be unit tests, as done in lab 4.  
+Comment which test cases are being tested in the test code.  
+Reduce comments on StoryBoard and provide a realistic use scenario.  
+Can add things such as UML and JavaDoc work into WorkFlow.  
+
+###Things to do:  
+* @Alex, reduction of storyboard comments + Realistic use storyboard. Persistent info.  
+* @Others, Unit tests for all test, convention of formatting for use cases on the wiki. This entails:  
+> 1. Making individual wiki pages for each group of use cases  
+> 2. Formatting them - agreed formatting method is the same as Robin's 'Borrowing' use case  
+> 3. For exceptions, follow Hailey's approach to formatting exceptions - show where they occur in basic flow.  
+> 4. Keep testing code in the project itself, and provide a link to the Github page to view that code
+
+
+
+***
+
+
 ## Meeting #1 - Feb. 2, 2016
 ###Things to do:
  - Set up wiki
