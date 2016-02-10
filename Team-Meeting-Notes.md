@@ -22,6 +22,7 @@ Can add things such as UML and JavaDoc work into WorkFlow.
 
 
 ## Meeting #1 - Feb. 2, 2016
+Attendance: Robin, Satyen, Alex, Hailey, Shahzeb
 ###Things to do:
  - Set up wiki
  - Make tests
