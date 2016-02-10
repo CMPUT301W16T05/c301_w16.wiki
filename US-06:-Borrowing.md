@@ -49,7 +49,7 @@ Wrong items exist in the view.
 
 **Test**  
 
-```
+```ruby
 public class BorrowTest extends ActivityInstrumentationTestCase2<Thing> {
     public Thing thing1 = new Thing();
     public Thing thing2 = new Thing();
