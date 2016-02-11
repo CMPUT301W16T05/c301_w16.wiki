@@ -54,7 +54,6 @@ As a user, I want to edit the contact information in my profile.
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 * try an existing username
 * try a username that doesn't exist
-* try your own username
 
 ###Searching
 
