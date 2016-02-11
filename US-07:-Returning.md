@@ -9,9 +9,9 @@
 **_Trigger_**: Other user releases a Thing from their posession.   
 **_Postcondition_**: The Thing is placed back into the primary users possession, and the status is set to available. It become searchable again.  
 **_Possible Exceptions_**:  
-1.1 Secondary user never releases an item - set a time constraint
-3.1 Signal does not send or is not received
-6.1 Item does not re-appear   
+1.1 Secondary user never releases an item - set a time constraint  
+3.1 Signal does not send or is not received   
+6.1 Item does not re-appear     
 
 Wrong items appear in the view.  
 
