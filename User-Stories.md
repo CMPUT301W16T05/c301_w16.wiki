@@ -302,8 +302,6 @@ _Postcondition_:
 
 _Exceptions_:
 
-###Bidding
-
 ###Returning
 
 **US 07.01.01**
@@ -321,5 +319,3 @@ _Trigger_: Secondary user releases a borrowed item.
 _Postcondition_: Primary user has owned Thing status change from borrowed to available. Secondary user loses access to the item.
 
 _Exceptions_: Communication error between users, status updating issues, removing a Thing from the borrower’s list of Things.
-
-###Offline behaviour
