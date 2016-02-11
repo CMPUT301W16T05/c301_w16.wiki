@@ -1,6 +1,6 @@
 ###US 03.01.01
 
-_Name_: AddMyProfile
+_Name_: CreateMyProfile
 
 _Actors_: User (primary)
 
