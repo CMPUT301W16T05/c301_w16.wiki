@@ -64,8 +64,8 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.
 * try keywords that match at least one item not already borrowed
 * try specifying nothing
-* try specifying nonsense words/words that match nothing
-* try specifying only non-alphabetic characters
+* try a search that matches nothing in the system
+* try a search whose results are reduced because at least one matching item is borrowed
 
 **US 04.02.01**
 
