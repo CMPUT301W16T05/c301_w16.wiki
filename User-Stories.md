@@ -1,4 +1,3 @@
-## User Stories
 ###Things
 
 **US 01.01.01**
@@ -28,6 +27,8 @@ As an owner or borrower, I want a thing to have a status of one of: available, b
 
 ###User profile
 
+[Use Cases](https://github.com/CMPUT301W16T05/c301_w16/wiki/US-03:-User-Profile)
+
 **US 03.01.01**
 
 As a user, I want a profile with a unique username and my contact information.
@@ -56,6 +57,8 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 * try your own username
 
 ###Searching
+
+[Use Cases](https://github.com/CMPUT301W16T05/c301_w16/wiki/US-04:-Searching)
 
 **US 04.01.01**
 
@@ -120,6 +123,8 @@ As an owner, I want to set a borrowed thing to be available when it is returned.
 
 ###Offline behaviour
 
+[Use Cases](https://github.com/CMPUT301W16T05/c301_w16/wiki/US-08:-Offline-Behaviour)
+
 **US 08.01.01**
 
 As an owner, I want to define new things while offline, and push the additions once I get connectivity.
@@ -127,7 +132,7 @@ As an owner, I want to define new things while offline, and push the additions o
 * try defining a thing invalidly
 * try regaining connectivity only very briefly, before losing it again
 
-## Use Cases
+## Use Cases - Move and delete please!
 ### Things
 
 **US 01.01.01**
@@ -297,138 +302,6 @@ _Postcondition_:
 
 _Exceptions_:
 
-###User Profile
-
-**US 03.01.01**
-
-_Name_: AddMyProfile
-
-_Actors_: User (primary)
-
-_Goal_: Store contact information and username (unique) for user
-	
-_Precondition_: User is logged in and does not have a profile saved
-
-_Trigger_: User opens app from launcher
-
-_Postcondition_: User profile created
-
-_Basic Flow_:
-
-1. User opens app the app from the launchpad, having not created a profile in the past
-2. System displays profile creation page
-3. User fills out their profile details in the fields and presses "Save"
-4. System saves information and returns User to Home screen
-
-_Exceptions_: 
-
-* 3) If User fails to fill in all required fields or gives an invalid input
- * 3.1) System displays an error
- * 3.2) System returns to step 2
-
-**US 03.02.01**
-
-_Name_: EditMyProfile
-	
-_Actors_: User (primary)
-	
-_Goal_: User changes their contact information
-	
-_Precondition_: User is logged in, has already created profile, and desires to change their profile.  User has selected "Profile" on the Home screen.
-
-_Trigger_: User selects "Edit" on their profile page
-	
-_Postcondition_: On success, new User profile details saved
-
-_Basic Flow_:
-
-1. User selects "Profile" on Home screen
-2. System displays profile edit page with User's saved details
-3. User edits their profile details and presses "Save"
-4. System saves information and returns User to Profile screen
-	
-_Exceptions_: 
-
-* 3) If User leaves a field blank or gives an invalid input
- * 3.1) System displays an error
- * 3.2) System returns to step 2
-
-**US 03.03.01**
-
-_Name_: GetUserForThing
-
-_Actors_: User (primary)
-
-_Goal_: User retrieves and shows contact information corresponding to a selected Thing
-
-_Precondition_: User is logged in.  User is viewing an Item Profile.
-
-_Trigger_: User clicks "Username", in the text "Owned by _Username_"
-
-_Postcondition_: Contact information for that Thing displayed
-
-_Basic Flow_:
-
-1. User selects clickable owner's username on an item's profile page
-2. System displays the public profile page of the owner of the item
-
-_Exceptions_:
-
-###Searching
-
-**US 04.01.01**
-
-_Name_: SearchByKeywords
-	
-_Actors_: Borrower (primary)
-	
-_Goal_: Retrieve a list of all things not currently borrowed with descriptions containing all keywords
-	
-_Precondition_: Borrower is logged in.  Borrower knows keywords they will search for.  Borrower is viewing the Search screen. 
-
-_Trigger_: Borrower enters one or more keywords, then presses ENTER/Search
-	
-_Postcondition_: On success, list of any matching Things retrieved
-
-_Basic Flow_:
-
-1. Borrower selects "Search" on the Home screen, or chooses to return to the Search page from a previous search
-2. System displays Search page to User
-3. Borrower enters keyword(s) into the search bar
-4. System retrieves a list of all things not currently borrowed with descriptions containing the keyword(s)
-	
-_Exceptions_:
-
-* 3) If Borrower enters nothing in the search field but presses ENTER/Search
- * 3.1) System displays an error
- * 3.2) System returns to step 2
-
-**US 04.02.01**
-
-_Name_: ViewSearchResults
-	
-_Actors_: Borrower (primary)
-	
-_Goal_: Display items matching search that are not currently borrowed, with their description, owner username, and status
-
-_Precondition_: Borrower has performed a valid search as per US 04.01.01
-
-_Trigger_: Search (Elasticsearch?) returns some Thing(s) that is/are not borrowed
-	
-_Postcondition_: On success, list of matching Thing(s) with required information displayed
-
-_Basic Flow_:
-
-1. US 04.01.01 executed
-2. System displays list of search results
-3. Borrower views search results
-	
-_Exceptions_:
-
-* 1) If there are no matching Things
- * 1.1) display a message like, "Your search has returned no results."
- * 1.2) allow Borrower to perform another search as per US 04.01.01
-
 ###Bidding
 
 **US 05.01.01**
@@ -582,31 +455,3 @@ _Postcondition_: Primary user has owned Thing status change from borrowed to ava
 _Exceptions_: Communication error between users, status updating issues, removing a Thing from the borrower’s list of Things.
 
 ###Offline behaviour
-
-**US 08.01.01**
-
-_Name_: AddAThingOffline
-	
-_Actors_: Owner (primary)
-	
-_Goal_: Owner defines a new Thing while offline, which is pushed once connectivity is regained
-	
-_Precondition_: Owner knows the Thing they would like to add and its details.  Owner has selected "Items" on the Home screen, then "+", then filled in the Thing's information.  There is no internet connection.
-
-_Trigger_: Owner presses "Save"
-	
-_Postcondition_: On success, new Thing is saved locally on the device, and is pushed to the server once an internet connection is found.
-
-_Basic Flow_:
-
-1. Owner selects "Items" on the Home screen, then "+", fills in the Thing's information, and presses "Save"
-2. System caches Owner's addition
-3. System monitors for internet connection to return, in the meantime allowing the Owner to use the app with offline functionality
-4. System pushes changes to the server when the network connection returns
-5. Others can now view and bid on the Owner's Thing
-	
-_Exceptions_:
-
-* 2) If enough offline additions have been made that the cache is full
- * 2.1) do not save and display an error message
- * 2.2) return to Home
