@@ -1,3 +1,11 @@
+User profile will contain the following fields:
+* username
+* first name
+* last name
+* email address
+* phone number
+* previous experience with chickens
+
 ###US 03.01.01
 
 _Name_: CreateMyProfile
