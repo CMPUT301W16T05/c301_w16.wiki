@@ -1,0 +1,76 @@
+###User Profile
+
+**US 03.01.01**
+
+_Name_: AddMyProfile
+
+_Actors_: User (primary)
+
+_Goal_: Store contact information and username (unique) for user
+	
+_Precondition_: User is logged in and does not have a profile saved
+
+_Trigger_: User opens app from launcher
+
+_Postcondition_: User profile created
+
+_Basic Flow_:
+
+1. User opens app the app from the launchpad, having not created a profile in the past
+2. System displays profile creation page
+3. User fills out their profile details in the fields and presses "Save"
+4. System saves information and returns User to Home screen
+
+_Exceptions_: 
+
+* 3) If User fails to fill in all required fields or gives an invalid input
+ * 3.1) System displays an error
+ * 3.2) System returns to step 2
+
+**US 03.02.01**
+
+_Name_: EditMyProfile
+	
+_Actors_: User (primary)
+	
+_Goal_: User changes their contact information
+	
+_Precondition_: User is logged in, has already created profile, and desires to change their profile.  User has selected "Profile" on the Home screen.
+
+_Trigger_: User selects "Edit" on their profile page
+	
+_Postcondition_: On success, new User profile details saved
+
+_Basic Flow_:
+
+1. User selects "Profile" on Home screen
+2. System displays profile edit page with User's saved details
+3. User edits their profile details and presses "Save"
+4. System saves information and returns User to Profile screen
+	
+_Exceptions_: 
+
+* 3) If User leaves a field blank or gives an invalid input
+ * 3.1) System displays an error
+ * 3.2) System returns to step 2
+
+**US 03.03.01**
+
+_Name_: GetUserForThing
+
+_Actors_: User (primary)
+
+_Goal_: User retrieves and shows contact information corresponding to a selected Thing
+
+_Precondition_: User is logged in.  User is viewing an Item Profile.
+
+_Trigger_: User clicks "Username", in the text "Owned by _Username_"
+
+_Postcondition_: Contact information for that Thing displayed
+
+_Basic Flow_:
+
+1. User selects clickable owner's username on an item's profile page
+2. System displays the public profile page of the owner of the item
+
+_Exceptions_:
