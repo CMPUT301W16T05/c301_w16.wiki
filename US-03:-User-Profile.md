@@ -24,6 +24,9 @@ _Exceptions_:
 * 3) If User fails to fill in all required fields or gives an invalid input
  * 3.1) System displays an error
  * 3.2) System returns to step 2
+* 4) If username is found to be already in use
+ * 4.1) System displays an error
+ * 4.2) System returns to step 2
 
 ###US 03.02.01
 
@@ -51,6 +54,9 @@ _Exceptions_:
 * 3) If User leaves a field blank or gives an invalid input
  * 3.1) System displays an error
  * 3.2) System returns to step 2
+* 4) If username is found to be already in use
+ * 4.1) System displays an error
+ * 4.2) System returns to step 2
 
 ###US 03.03.01
 
