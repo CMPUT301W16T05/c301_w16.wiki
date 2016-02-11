@@ -1,6 +1,4 @@
-###User Profile
-
-**US 03.01.01**
+###US 03.01.01
 
 _Name_: AddMyProfile
 
@@ -27,7 +25,7 @@ _Exceptions_:
  * 3.1) System displays an error
  * 3.2) System returns to step 2
 
-**US 03.02.01**
+###US 03.02.01
 
 _Name_: EditMyProfile
 	
@@ -54,7 +52,7 @@ _Exceptions_:
  * 3.1) System displays an error
  * 3.2) System returns to step 2
 
-**US 03.03.01**
+###US 03.03.01
 
 _Name_: GetUserForThing
 
