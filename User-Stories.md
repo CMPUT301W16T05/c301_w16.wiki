@@ -1,4 +1,5 @@
 ###Things
+[Use Cases](https://github.com/CMPUT301W16T05/c301_w16/wiki/US-01:-Things)
 
 **US 01.01.01**
 
@@ -21,6 +22,7 @@ As an owner, I want to edit a thing in my things.
 As an owner, I want to delete a thing in my things.
 
 ###Status
+[Use Cases](https://github.com/CMPUT301W16T05/c301_w16/wiki/US-02:-Status)
 
 **US 02.01.01**
 As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.
@@ -77,6 +79,7 @@ As a borrower, I want search results to show each thing not currently borrowed w
 * try a search with a single result
 
 ###Bidding
+[Use Cases](https://github.com/CMPUT301W16T05/c301_w16/wiki/US-05:-Bidding)
 
 **US 05.01.01**
 
@@ -107,6 +110,7 @@ As an owner, I want to accept a bid on one of my things, setting its status to b
 As an owner, I want to decline a bid on one of my things.
 
 ###Borrowing
+[Use Cases](https://github.com/CMPUT301W16T05/c301_w16/wiki/US-06:-Borrowing)
 
 **US 06.01.01**
 
@@ -117,6 +121,7 @@ As a borrower, I want to view a list of things I am borrowing, each thing with i
 As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.
 
 ###Returning
+[Use Cases](https://github.com/CMPUT301W16T05/c301_w16/wiki/US-07:-Returning)
 
 **US 07.01.01**
 
@@ -132,4 +137,3 @@ As an owner, I want to define new things while offline, and push the additions o
 * try defining a thing according to requirements
 * try defining a thing invalidly
 * try regaining connectivity only very briefly, before losing it again
-
