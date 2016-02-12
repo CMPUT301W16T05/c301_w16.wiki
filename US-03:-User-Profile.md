@@ -6,21 +6,21 @@ User profile will contain the following fields:
 * phone number
 * previous experience with chickens
 
-###US 03.01.01
+###US 03.01.01 - Create Profile with Username and Contact Info
 
-_Name_: CreateMyProfile
+**_Name_**: CreateMyProfile
 
-_Actors_: User (primary)
+**_Actors_**: User (primary)
 
-_Goal_: Store contact information and username (unique) for user
+**_Goal_**: Store contact information and username (unique) for user
 	
-_Precondition_: User is logged in and does not have a profile saved
+**_Precondition_**: User is logged in and does not have a profile saved
 
-_Trigger_: User opens app from launcher
+**_Trigger_**: User opens app from launcher
 
-_Postcondition_: User profile created
+**_Postcondition_**: User profile created
 
-_Basic Flow_:
+**_Basic Flow_**:
 
 1. User opens app the app from the launchpad, having not created a profile in the past
 2. System displays profile creation page
@@ -36,28 +36,28 @@ _Exceptions_:
  * 4.1) System displays an error
  * 4.2) System returns to step 2
 
-###US 03.02.01
+###US 03.02.01 - Edit Profile Details
 
-_Name_: EditMyProfile
+**_Name_**: EditMyProfile
 	
-_Actors_: User (primary)
+**_Actors_**: User (primary)
 	
-_Goal_: User changes their contact information
+**_Goal_**: User changes their contact information
 	
-_Precondition_: User is logged in, has already created profile, and desires to change their profile.  User has selected "Profile" on the Home screen.
+**_Precondition_**: User is logged in, has already created profile, and desires to change their profile.  User has selected "Profile" on the Home screen.
 
-_Trigger_: User selects "Edit" on their profile page
+**_Trigger_**: User selects "Edit" on their profile page
 	
-_Postcondition_: On success, new User profile details saved
+**_Postcondition_**: On success, new User profile details saved
 
-_Basic Flow_:
+**_Basic Flow_**:
 
 1. User selects "Profile" on Home screen
 2. System displays profile edit page with User's saved details
 3. User edits their profile details and presses "Save"
 4. System saves information and returns User to Profile screen
 	
-_Exceptions_: 
+**_Exceptions_**: 
 
 * 3) If User leaves a field blank or gives an invalid input
  * 3.1) System displays an error
@@ -66,21 +66,21 @@ _Exceptions_:
  * 4.1) System displays an error
  * 4.2) System returns to step 2
 
-###US 03.03.01
+###US 03.03.01 - Get Contact Info for User of a Chicken
 
-_Name_: GetUserForThing
+**_Name_**: GetUserForThing
 
-_Actors_: User (primary)
+**_Actors_**: User (primary)
 
-_Goal_: User retrieves and shows contact information corresponding to a selected Thing
+**_Goal_**: User retrieves and shows contact information corresponding to a selected Thing
 
-_Precondition_: User is logged in.  User is viewing an Item Profile.
+**_Precondition_**: User is logged in.  User is viewing an Item Profile.
 
-_Trigger_: User clicks "Username", in the text "Owned by _Username_"
+**_Trigger_**: User clicks "Username", in the text "Owned by _Username_"
 
-_Postcondition_: Contact information for that Thing displayed
+**_Postcondition_**: Contact information for that Thing displayed
 
-_Basic Flow_:
+**_Basic Flow_**:
 
 1. User selects clickable owner's username on an item's profile page
 2. System displays the public profile page of the owner of the item
