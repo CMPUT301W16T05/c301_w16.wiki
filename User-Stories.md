@@ -66,14 +66,15 @@ As a borrower, I want to specify a set of keywords, and search for all things no
 * try specifying nothing
 * try a search that matches nothing in the system
 * try a search whose results are reduced because at least one matching item is borrowed
-* try testing case sensitivity
+* try changing letter case
+* try adding punctuation
 
 **US 04.02.01**
 
 As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.
 * try a set of search results that contains more than one item
 * try a search that matches nothing in the system
-* try a search whose results are reduced because at least one matching item is borrowed
+* try a search with a single result
 
 ###Bidding
 
