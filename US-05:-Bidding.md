@@ -23,7 +23,7 @@ View.
 ###**US 05.02.01**
 
 **_Name_**: SeeMyBiddedThings  
-**_Actors_**: Logged-in user (primary)
+**_Actors_**: Logged-in user (primary)  
 **_Goal_**: See all things user has placed a bid upon.  
 **_Precondition_**: User is logged in. User is in the Items View and User has
 placed bid on atleast one item.  
@@ -56,7 +56,7 @@ Thing's descriptions, statuses and owners are also displayed.
 ###**US 05.04.01**
 
 **_Name_**: SeeAllMyThingsWithBid  
-**_Actors_**: Logged-in user (primary)
+**_Actors_**: Logged-in user (primary)  
 **_Goal_**: Show all items owned by user that have atleast one bid on them.  
 **_Precondition_**: User is logged in. User has atleast one item available. User
 has atleast one item with at least one bid on it.  
@@ -115,7 +115,7 @@ one bid placed on it.
 ###**US 05.07.01**
 
 **_Name_**: DeclineBidOnItem  
-**_Actors_**: Logged-in user (primary), Server, Secondary User  
+**_Actors_**: Logged-in user (primary), Secondary User  
 **_Goal_**: A bid is declined on an owned item  
 **_Precondition_**: User is logged in. User viewing an items bids. Item has at least
 one bid placed on it.  
