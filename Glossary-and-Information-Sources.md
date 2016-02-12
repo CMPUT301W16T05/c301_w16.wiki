@@ -13,8 +13,12 @@
 **Thing:** A thing is some type of real-world object being tracked by the application with the possibility of being lent out. It entails objects owned by a user, and objects owned by other users (in our case, the things of interest are chickens)  
 **User:** A user is someone who is employing our application for its intended purpose  
 
-## Information Sources
-None at this time.
+## Related Information
+* See the encyclopedia definition of a "chicken" [here] (http://www.britannica.com/animal/chicken)
+* Some information on chickens as pets can be found [here] (https://en.wikipedia.org/wiki/Chickens_as_pets)
+* See a simple explanation of the terms "borrow" and "lend", and their relationship [here] (http://www.eslcafe.com/grammar/confusing_words_lend_borrow.html)
+* A more detailed explanation of what "bidding" is can viewed [here] (https://en.wikipedia.org/wiki/Bidding)
+
 ## License
 Apache License
 
