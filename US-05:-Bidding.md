@@ -106,7 +106,7 @@ one bid placed on it.
 1. Logged In User selects Accept Bid.  
 2. Server starts transaction.  
   2.1 Server marks other bids as declined.  
-  2.2 Server changes status of item to borrowed
+  2.2 Server changes status of item to borrowed  
   2.3 Server marks Secondary User as the new Possessor of item.  
   2.4 Server reduces Secondary User's balance by bid amount.  
 3. If transaction fails rollback.  
