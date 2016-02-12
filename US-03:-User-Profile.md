@@ -1,10 +1,10 @@
 _User profile will contain the following fields:_
-_* username_
-_* first name_
-_* last name_
-_* email address_
-_* phone number_
-_* previous experience with chickens_
+* _username_
+* _first name_
+* _last name_
+* _email address_
+* _phone number_
+* _previous experience with chickens_
 
 ###US 03.01.01 - Create Profile with Username and Contact Info
 
