@@ -1,27 +1,26 @@
+###US 02.01.01 - Thing Has Status: Available, Bidded, or Borrowed
 
-**US 02.01.01**
-
-_Name_: 
+**_Name_:** 
 	ThingHasStatus
 
-_Actors_:
+**_Actors_:**
 	Server (primary)
 
-_Goal_:
+**_Goal_:**
 	All items must have a status.
 
-_Precondition_:
+**_Precondition_:**
 
-_Trigger_:
+**_Trigger_:**
 	Adding, bidding-on, and lending out items must change
 		item's status.
 
-_Postcondition_:
+**_Postcondition_:**
 	Adding a new item will initialize it with available status.
 	Bidding on an item will change status to bidded.
 	Accepting a big will change status to borrowed.
 
-_Exceptions_:
+**_Exceptions_:**
 
 ---
 ###Tests
