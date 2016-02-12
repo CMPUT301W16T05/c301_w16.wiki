@@ -14,60 +14,62 @@ system places bid on item. System sends notification to Secondary User.
 	User does not have enough monetary amount in account for bid
 	Item is no longer available by the time bid is placed.
 
+**Basic Flow**
+1. 
+2.
+
+---
 ###**US 05.02.01**
 
-_Name_: SeeMyBiddedThings 
-
-_Actors_: Logged-in user (primary), Server
-
-_Goal_: See all things user has placed a bid upon.
-
-_Precondition_: User is logged in. User is in the Items View and User has
-placed bid on atleast one item.
-
-_Trigger_: User selects "See My Bids" button in the Items View
-
-_Postcondition_: Server checks if there are things with a bid on them from the
+**_Name_**: SeeMyBiddedThings  
+**_Actors_**: Logged-in user (primary), Server  
+**_Goal_**: See all things user has placed a bid upon.  
+**_Precondition_**: User is logged in. User is in the Items View and User has
+placed bid on atleast one item.  
+**_Trigger_**: User selects "See My Bids" button in the Items View  
+**_Postcondition_**: Server checks if there are things with a bid on them from the
 user. The list of things that have bids on them by the user are displayed.
-Thing's descriptions, statuses and owners are also displayed.
+Thing's descriptions, statuses and owners are also displayed.  
+**_Exceptions_**: There are no things that the user has a bid on.  
 
-_Exceptions_: There are no things that the user has a bid on.
+**Basic Flow**
+1.
+2.
 
-**US 05.03.01**
+---
+###**US 05.03.01**
 
-_Name_: ReceiveNewBidNotification
+**_Name_**: ReceiveNewBidNotification  
+**_Actors_**: Logged-in user (primary), Server, Secondary User  
+**_Goal_**: New notification displayed in the notification view  
+**_Precondition_**: User has an Item available for taking bids  
+**_Trigger_**: Secondary user places bid on user's item.  
+**_Postcondition_**: Server adds notification to user notifications.  
+**_Exceptions_**:  
 
-_Actors_: Logged-in user (primary), Server, Secondary User
+**Basic Flow**
+1.
+2.
 
-_Goal_: New notification displayed in the notification view
+---
+###**US 05.04.01**
 
-_Precondition_: User has an Item available for taking bids
+**_Name_**: SeeAllMyThingsWithBid  
+**_Actors_**: Logged-in user (primary), Server  
+**_Goal_**: Show all items owned by user that have atleast one bid on them.  
+**_Precondition_**: User is logged in. User has atleast one item available. User
+has atleast one item with at least one bid on it.  
+**_Trigger_**: User selects "See Items With Bids" from the Items view  
+**_Postcondition_**: Server rechecks items to ensure bids are still present on the
+items. The list of items is shown in the view.  
+**_Exceptions_**: No Items with Bids  
 
-_Trigger_: Secondary user places bid on user's item.
+**Basic Flow**
+1.
+2.
 
-_Postcondition_: Server adds notification to user notifications.
-
-_Exceptions_:  
-
-**US 05.04.01**
-
-_Name_: SeeAllMyThingsWithBid
-
-_Actors_: Logged-in user (primary), Server
-
-_Goal_: Show all items owned by user that have atleast one bid on them.
-
-_Precondition_: User is logged in. User has atleast one item available. User
-has atleast one item with at least one bid on it.
-
-_Trigger_: User selects "See Items With Bids" from the Items view
-
-_Postcondition_: Server rechecks items to ensure bids are still present on the
-items. The list of items is shown in the view.
-
-_Exceptions_: No Items with Bids
-
-**US 05.05.01**
+---
+###**US 05.05.01**
 
 _Name_: ViewAllBidsOnMyItem
 
