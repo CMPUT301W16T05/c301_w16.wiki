@@ -1,4 +1,3 @@
-#Borrowing
 
 ###**US 06.01.01 - See Things Being Borrowed from Others**
 
