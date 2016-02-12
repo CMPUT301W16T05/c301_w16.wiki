@@ -89,4 +89,4 @@ _User profile will contain the following fields:_
 
 ---
 ###Tests
-Tests for User profile can be found here: [User Profile Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/UserProfileTest.java)
+Tests for User profile can be found here: [User Profile Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/UserProfileTest.java), [User Profile Activity Tests] (https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/EditProfileActivityTest.java)
