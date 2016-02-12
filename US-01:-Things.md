@@ -28,7 +28,7 @@
 	Information not filled in on the item profile view.
 	Invalid information filled for item.
 
-
+---
 ###US 01.01.02 - View List of My Things, with Associated Info
 
 **_Name_:** 
@@ -55,7 +55,7 @@
 
 **_Exceptions_:**
 
-
+---
 ###US 01.01.03 - View One of My Things, with Its Info
 
 **_Name_:** 
@@ -83,7 +83,7 @@
 
 **_Exceptions_:**
 
-
+---
 ###US 01.01.04 - Edit One of My Things
 
 **_Name_:** 
@@ -111,7 +111,7 @@
 
 **_Exceptions_:**
 
-
+---
 ###US 01.01.05 - Delete One of My Things
 
 **_Name_:**
