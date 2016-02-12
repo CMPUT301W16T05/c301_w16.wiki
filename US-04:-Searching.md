@@ -25,6 +25,7 @@
  * 3.1) System displays an error
  * 3.2) System returns to step 2
 
+---
 ###US 04.02.01 - View Search Results
 
 **_Name_**: ViewSearchResults
