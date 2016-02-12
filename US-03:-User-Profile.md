@@ -66,7 +66,7 @@ User profile will contain the following fields:
  * 4.1) System displays an error
  * 4.2) System returns to step 2
 
-###US 03.03.01 - Get Contact Info for User of a Chicken
+###US 03.03.01 - Get Contact Info for User of Chicken
 
 **_Name_**: GetUserForThing
 
