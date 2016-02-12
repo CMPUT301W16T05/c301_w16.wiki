@@ -22,6 +22,6 @@ Wrong items appear in the view.
 5. setReturned clears the possession of a Thing, and sets the status to Available.    
 6. Item becomes searchable again.  
 
-
-
-***
+---
+###Tests
+Tests for returning can be found here: [Return Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/ReturningTest.java)
