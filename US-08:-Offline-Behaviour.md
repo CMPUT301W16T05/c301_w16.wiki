@@ -25,3 +25,7 @@
 * 2) If enough offline additions have been made that the cache is full
  * 2.1) do not save and display an error message
  * 2.2) return to Home
+
+---
+###Tests
+Tests for offline behaviour can be found here: [Offline Behaviour Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/OfflineBehaviourTest.java)
