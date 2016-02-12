@@ -66,6 +66,7 @@ As a borrower, I want to specify a set of keywords, and search for all things no
 * try specifying nothing
 * try a search that matches nothing in the system
 * try a search whose results are reduced because at least one matching item is borrowed
+* try testing case sensitivity
 
 **US 04.02.01**
 
