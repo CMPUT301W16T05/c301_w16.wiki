@@ -27,7 +27,7 @@ User profile will contain the following fields:
 3. User fills out their profile details in the fields and presses "Save"
 4. System saves information and returns User to Home screen
 
-_Exceptions_: 
+**_Exceptions_**: 
 
 * 3) If User fails to fill in all required fields or gives an invalid input
  * 3.1) System displays an error
@@ -85,4 +85,4 @@ _Exceptions_:
 1. User selects clickable owner's username on an item's profile page
 2. System displays the public profile page of the owner of the item
 
-_Exceptions_:
+**_Exceptions_**:
