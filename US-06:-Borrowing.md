@@ -43,9 +43,6 @@ Wrong items exist in the view.
 5. System displays the data to the user.  
 6. User can choose to select item and view further details.  
 
-
-***
-
 ---
 ###Tests
 Tests for borrowing can be found here: [Borrowing Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/BorrowTest.java)
