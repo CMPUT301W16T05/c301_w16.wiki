@@ -140,3 +140,7 @@ _Postcondition_:
 	The item is deleted from the system.
 
 _Exceptions_:
+
+---
+###Tests
+Tests for bidding can be found here: [Thing Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/ThingTest.java)
