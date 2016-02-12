@@ -50,3 +50,7 @@
 * 1) If there are no matching Things
  * 1.1) display a message like, "Your search has returned no results."
  * 1.2) allow Borrower to perform another search as per US 04.01.01
+
+---
+###Tests
+Tests for searching can be found here: [Searching Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/SearchTest.java)
