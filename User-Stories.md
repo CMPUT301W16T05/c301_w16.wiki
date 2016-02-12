@@ -135,5 +135,4 @@ As an owner, I want to set a borrowed thing to be available when it is returned.
 
 As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 * try defining a thing according to requirements
-* try defining a thing invalidly
 * try regaining connectivity only very briefly, before losing it again
