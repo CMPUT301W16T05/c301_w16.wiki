@@ -6,6 +6,7 @@ _User profile will contain the following fields:_
 * _phone number_
 * _previous experience with chickens_
 
+---
 ###US 03.01.01 - Create Profile with Username and Contact Info
 
 **_Name_**: CreateMyProfile
@@ -36,6 +37,7 @@ _User profile will contain the following fields:_
  * 4.1) System displays an error
  * 4.2) System returns to step 2
 
+---
 ###US 03.02.01 - Edit Profile Details
 
 **_Name_**: EditMyProfile
@@ -66,6 +68,7 @@ _User profile will contain the following fields:_
  * 4.1) System displays an error
  * 4.2) System returns to step 2
 
+---
 ###US 03.03.01 - Get Contact Info for User of Chicken
 
 **_Name_**: GetUserForThing
