@@ -71,57 +71,53 @@ items. The list of items is shown in the view.
 ---
 ###**US 05.05.01**
 
-_Name_: ViewAllBidsOnMyItem
+**_Name_**: ViewAllBidsOnMyItem  
+**_Actors_**: Logged-in user (primary), Server  
+**_Goal_**: Show all the bids placed on an owned available item  
+**_Precondition_**: User is logged in. User is viewing owned items in Items View.  
+**_Trigger_**: User selects an owned item from the item view.  
+**_Postcondition_**: Server checks item to see all bids placed. User is shown list
+of all bids placed on the item.  
+**_Exceptions_**: No bids placed on the item.  
 
-_Actors_: Logged-in user (primary), Server
+**_Basic Flow_**
+1.
+2.
 
-_Goal_: Show all the bids placed on an owned available item
+---
+###**US 05.06.01**
 
-_Precondition_: User is logged in. User is viewing owned items in Items View.
-
-_Trigger_: User selects an owned item from the item view.
-
-_Postcondition_: Server checks item to see all bids placed. User is shown list
-of all bids placed on the item.
-
-_Exceptions_: No bids placed on the item.
-
-**US 05.06.01**
-
-_Name_: AcceptBidOnItem
-
-_Actors_: Logged-in user (primary), Server, Secondary User
-
-_Goal_: User accepts a bid placed on owned item and lends item to Secondary
-User
-
-_Precondition_: User logged in. User viewing an items bids. Item has atleast
-one bid placed on it.
-
-_Trigger_: User selects "Accept Bid" button on the items bids.
-
-_Postcondition_: Server rechecks to ensure bid has not been deleted by
+**_Name_**: AcceptBidOnItem  
+**_Actors_**: Logged-in user (primary), Server, Secondary User  
+**_Goal_**: User accepts a bid placed on owned item and lends item to Secondary
+User  
+**_Precondition_**: User logged in. User viewing an items bids. Item has atleast
+one bid placed on it.  
+**_Trigger_**: User selects "Accept Bid" button on the items bids.  
+**_Postcondition_**: Server rechecks to ensure bid has not been deleted by
 secondary user. Begin transaction. Server marks other bids as declined. Server
 changes status of Item to borrowed by secondary user. If transaction fails
-rollback else commit.
+rollback else commit.  
+**_Exceptions_**: Bid removed before accepted.  
 
-_Exceptions_: Bid removed before accepted.
+**_Basic Flow_**
+1.
+2.
 
-**US 05.07.01**
+---
+###**US 05.07.01**
 
-_Name_: DeclineBidOnItem
-
-_Actors_: Logged-in user (primary), Server, Secondary User
-
-_Goal_: A bid is declined on an owned item
-
-_Precondition_: User is logged in. User viewing an items bids. Item has atleast
-one bid placed on it.
-
-_Trigger_: User selects "Decline Bid" button on the items bids.
-
-_Postcondition_: Server rechecks to ensure bid is still placed on the item. Bid
+**_Name_**: DeclineBidOnItem  
+**_Actors_**: Logged-in user (primary), Server, Secondary User  
+**_Goal_**: A bid is declined on an owned item  
+**_Precondition_**: User is logged in. User viewing an items bids. Item has atleast
+one bid placed on it.  
+**_Trigger_**: User selects "Decline Bid" button on the items bids.  
+**_Postcondition_**: Server rechecks to ensure bid is still placed on the item. Bid
 is marked as declined. Server sends secondary user notification about declined
-bid.
+bid.  
+**_Exceptions_**: No bids available on item.
 
-_Exceptions_: No bids available on item.
+**_Basic Flow_**
+1.
+2.
