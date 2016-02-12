@@ -1,26 +1,20 @@
 
-**US 05.01.01**
+###**US 05.01.01**
 
-_Name_: PlaceBidOnAvailableThing
-
-_Actors_: Logged-in user (primary), Server, Secondary User
-
-_Goal_: User places a bid on an available item
-
-_Precondition_: User is logged in. User is viewing an Item Profile. User has a
-monetary amount in account.
-
-_Trigger_: User selects "Place Bid" and enters "Bid Amount" on the Item Profile
-View.
-
-_Postcondition_: System rechecks Item availability. If item still available
-system places bid on item. System sends notification to Secondary User. 
-
-_Exceptions_:
+**_Name_**: PlaceBidOnAvailableThing  
+**_Actors_**: Logged-in user (primary), Secondary User  
+**_Goal_**: User places a bid on an available item  
+**_Precondition_**: User is logged in. User is viewing an Item Profile. User has a
+monetary amount in account.  
+**_Trigger_**: User selects "Place Bid" and enters "Bid Amount" on the Item Profile
+View.  
+**_Postcondition_**: System rechecks Item availability. If item still available
+system places bid on item. System sends notification to Secondary User.  
+**_Exceptions_**:
 	User does not have enough monetary amount in account for bid
 	Item is no longer available by the time bid is placed.
 
-**US 05.02.01**
+###**US 05.02.01**
 
 _Name_: SeeMyBiddedThings 
 
