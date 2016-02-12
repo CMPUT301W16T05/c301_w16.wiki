@@ -86,3 +86,7 @@ User profile will contain the following fields:
 2. System displays the public profile page of the owner of the item
 
 **_Exceptions_**:
+
+---
+###Tests
+Tests for User profile can be found here: [User Profile Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/UserProfileTest.java)
