@@ -9,11 +9,11 @@ monetary amount in account.
 **_Trigger_**: User selects "Place Bid" and enters "Bid Amount" on the Item Profile
 View.  
 **_Postcondition_**: Bid is placed on item and notification sent to owner.  
-**_Exceptions_**:
+**_Exceptions_**:  
 1. Bidding user does not have enough monetary amount in account for bid.  
 2. Item is no longer available by the time bid is placed.  
 
-**_Basic Flow_**
+**_Basic Flow_**  
 1. Logged In User enters bid amount presses "Place Bid"  
 2. System verifies user has amount in account.  
 3. System registers bid on item.  
@@ -32,7 +32,7 @@ placed bid on atleast one item.
 Thing's descriptions, statuses and owners are also displayed.  
 **_Exceptions_**:  
 
-**Basic Flow**
+**_Basic Flow_**  
 1. Logged in User selects "See My Bids"  
 2. Server finds all items where user has a bid.  
 3. Server displays list to the user.  
@@ -48,7 +48,7 @@ Thing's descriptions, statuses and owners are also displayed.
 **_Postcondition_**: Server adds notification to user notifications.  
 **_Exceptions_**:  
 
-**Basic Flow**
+**_Basic Flow_**  
 1. Secondary User places bid on Logged In User's item  
 2. Server sends Logged In User new notification about bid  
 
@@ -65,7 +65,7 @@ has atleast one item with at least one bid on it.
 items. The list of items is shown in the view.  
 **_Exceptions_**:  
 
-**Basic Flow**
+**_Basic Flow_**  
 1. Logged In User selects "See Items With Bids"
 2. Server finds all of the user's items that have bids.  
 3. List is displayed to the user.  
@@ -82,7 +82,7 @@ items. The list of items is shown in the view.
 of all bids placed on the item.  
 **_Exceptions_**:  
 
-**_Basic Flow_**
+**_Basic Flow_**  
 1. User selects an owned item.  
 2. Server gets list of all bids for the item  
 3. List is shown to the user.  
@@ -97,12 +97,12 @@ User
 **_Precondition_**: User logged in. User viewing an items bids. Item has atleast
 one bid placed on it.  
 **_Trigger_**: User selects "Accept Bid" button on the items bids.  
-**_Postcondition_**:  Selected bid is accepted. The item is considered borrowed by bid placing user. Remaining bids are marked as declined.
-**_Exceptions_**:
+**_Postcondition_**:  Selected bid is accepted. The item is considered borrowed by bid placing user. Remaining bids are marked as declined.  
+**_Exceptions_**:  
 1. Bid removed before accepted.
 2. Secondary User no longer has enough balance in account.  
 
-**_Basic Flow_**
+**_Basic Flow_**  
 1. Logged In User selects Accept Bid.  
 2. Server starts transaction.  
   2.1 Server marks other bids as declined.  
@@ -120,7 +120,7 @@ one bid placed on it.
 **_Precondition_**: User is logged in. User viewing an items bids. Item has at least
 one bid placed on it.  
 **_Trigger_**: User selects "Decline Bid" button on the items bids.  
-**_Postcondition_**: Bid is marked as declined
+**_Postcondition_**: Bid is marked as declined  
 **_Exceptions_**: No bids available on item.
 
 **_Basic Flow_**  
