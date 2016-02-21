@@ -18,6 +18,7 @@
 * Some information on chickens as pets can be found [here] (https://en.wikipedia.org/wiki/Chickens_as_pets)
 * See a simple explanation of the terms "borrow" and "lend", and their relationship [here] (http://www.eslcafe.com/grammar/confusing_words_lend_borrow.html)
 * A more detailed explanation of what "bidding" is can viewed [here] (https://en.wikipedia.org/wiki/Bidding)
+* A popular "chicken" site: [BackYard Chickens] (http://www.backyardchickens.com)
 
 ## License
 Apache License
