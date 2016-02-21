@@ -13,6 +13,7 @@
 **Thing:** A thing is some type of real-world object being tracked by the application with the possibility of being lent out. It entails objects owned by a user, and objects owned by other users (in our case, the things of interest are chickens)  
 **User:** A user is someone who is employing our application for its intended purpose  
 
+---
 ## Related Information
 * See the encyclopedia definition of a "chicken" [here] (http://www.britannica.com/animal/chicken)
 * Some information on chickens as pets can be found [here] (https://en.wikipedia.org/wiki/Chickens_as_pets)
@@ -20,6 +21,10 @@
 * A more detailed explanation of what "bidding" is can viewed [here] (https://en.wikipedia.org/wiki/Bidding)
 * A popular "chicken" site: [BackYard Chickens] (http://www.backyardchickens.com)
 
+---
+## Coding References
+
+---
 ## License
 Apache License
 
