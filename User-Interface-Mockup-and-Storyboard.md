@@ -1,4 +1,4 @@
 ## User Interface Mockup
-![UI Mockup](https://drive.google.com/file/d/0B3pOPa1QHOHIVEQ2X19vTFVVZVE/view?usp=sharing)
+![UI Mockup](https://archive.org/download/c301_UIprototype/c301_UIprototype.png)
 ## Storyboard
-![Storyboard](https://drive.google.com/file/d/0B3pOPa1QHOHISU9tQ3MxQUV4RFk/view?usp=sharing)
+![Storyboard](https://archive.org/download/c301_storyboard/c301_storyboard.png)
