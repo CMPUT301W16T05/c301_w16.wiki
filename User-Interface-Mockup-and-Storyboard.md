@@ -1,4 +1,4 @@
 ## User Interface Mockup
-The UI mockup can be found [here](https://drive.google.com/file/d/0B3pOPa1QHOHIOEJoUklGMEl2YVk/view?usp=sharing).
-## Storyboard 
-A storyboard demonstrating several use cases for the UI can be found [here](https://drive.google.com/file/d/0B3pOPa1QHOHIN3FkazlaUFRGMVk/view?usp=sharing).
+![UI Mockup](https://drive.google.com/file/d/0B3pOPa1QHOHIVEQ2X19vTFVVZVE/view?usp=sharing)
+## Storyboard
+![Storyboard](https://drive.google.com/file/d/0B3pOPa1QHOHISU9tQ3MxQUV4RFk/view?usp=sharing)
