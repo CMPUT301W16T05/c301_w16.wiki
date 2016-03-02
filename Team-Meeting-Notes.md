@@ -1,3 +1,31 @@
+## Meeting #3 - Feb. 2, 2016
+
+elasticsearch - Alex
+
+controllers - Shahzeb
+
+models - Robin
+
+UI - Satyen, Hailey, et al
+
+Javadocs - Hailey
+
+Notes:
+- All attending
+- AppCompat?? - default from Android Studio
+- Models View update specific - Specific view list for each model
+- Models update views - controller updates model - Look at observable pattern for slightly different implementation
+- Javadocs - opening comments for each file, choose right methods for javadocs. Need to be understable by someone at the same skill level
+- Follow release plan if possible
+- Two search classes - fixed to controller and activity class
+- Apparently offline to online stuff is what breaks stuff
+- Try to get a test that completely covers use cases 
+- Nexus 5 device for testing at completion
+- Youtube slow in linux
+- Android has unique ID methods which we can use
+
+***
+
 ## Meeting #2 - Feb. 9, 2016  
 Attendance: Robin, Satyen, Alex, Hailey  
 ###Notes:  
