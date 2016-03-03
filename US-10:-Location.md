@@ -36,17 +36,17 @@
 
 **_Precondition_:**
 	User must be logged in.
-        The 'View Bids' button on a 
+        The item profile for a winning item must be open.
 
 **_Trigger_:**
-	Click the 'Photo' button on the item profile view and add
-	a photo from the phone's storage.
+	Click the 'View Location' button on the item profile to
+        get the location.
 
 **_Postcondition_:**
-	The item has been added or edited with a photograph.
+	The user has seen the location for a given item that the
+        owner has selected.
 
 **_Exceptions_:**
-	Photo can be left empty as well.
 
 ---
 ###Tests
