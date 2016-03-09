@@ -1,3 +1,12 @@
+## Meeting #4 - Mar. 8, 2016
+
+Attendance - Everyone
+Look into how to do notifications built into android
+Maybe don't launch nested intents
+Might want to look at SDK or android support libraries for merge issue
+Make the search bar more visible
+Think about adding singletons but probably not for activities
+
 ## Meeting #3 - Feb. 2, 2016
 
 elasticsearch - Alex
