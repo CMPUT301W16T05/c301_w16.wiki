@@ -1,3 +1,27 @@
+## Meeting #5 - Mar 15, 2016
+
+Notes:
+- Top back arrow? Currently calling finish()
+- Team index for elasticsearch
+- List of bugs not personal
+
+- Use just URI for images
+- Offline behaviour till next week
+
+Todo:
+- Photo and location to elasticsearch - Alex
+- Fix and complete Chickens 
+	- UpdateProfile - Robin
+	- Fix ItemViews - Shahzeb 
+- Start bidding - Satyen
+ 	- MapView
+- Start search  - Hailey
+- Change primary color - Satyen
+- Notifications - ?
+
+- Add password
+- Clucking chicken 
+
 ## Meeting #4 - Mar. 8, 2016
 
 Attendance - Everyone
