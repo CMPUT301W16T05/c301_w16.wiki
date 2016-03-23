@@ -1,3 +1,26 @@
+## Meeting #6 - Mar 22, 2016
+All here
+Todo:
+- UpdateChickenProfile - Robin will complete today
+- Bidding - Satyen
+- Mapview - Shahzeb
+- Copout offline mode - Alex
+    - Assume new user if trying to log in 
+    - Already verified correct user is prioritized (focus on this)
+    - Save stuff locally for offline mode? 
+    - Save User locally? 
+- Search refinement - Hailey
+- Textbox view issues - Hailey
+- Add/EditProfile blank fields - Hailey
+- Update release planning - Hailey
+- Spam add chicken button to get more chickens - Alex
+- Tests - Shahzeb
+- Simple mailbox - Alex
+     - WOW - Advanced Settings - Shahzeb
+    - User picture too similar to existing stuff
+
+- Testing library Robotium & Espresso 
+
 ## Meeting #5 - Mar 15, 2016
 All here
 
