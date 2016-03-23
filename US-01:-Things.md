@@ -4,8 +4,7 @@
 	AddAThing
 
 **_Actors_:**
-	Logged-in user (primary)
-	Server 
+	Logged-in user (primary) 
 
 **_Goal_:**			
 	Add a new thing to the user's list of things.
@@ -36,7 +35,6 @@
 
 **_Actors_:**
 	Logged-in user (primary)
-	Server
 
 **_Goal_:**
 	See all of user's things. 
@@ -63,7 +61,6 @@
 
 **_Actors_:**
 	Logged-in user (primary)
-	Server
 
 **_Goal_:**
 	See details of a specific thing that user has.
@@ -91,7 +88,6 @@
 
 **_Actors_:**
 	Logged-in user (primary)
-	Server
 
 **_Goal_:**
 	Edit details of a specific thing that user has.
@@ -119,7 +115,6 @@
 
 **_Actors_:**
 	Logged-in user (primary)
-	Server
 
 **_Goal_:**
 	Delete a specific thing that user has.
