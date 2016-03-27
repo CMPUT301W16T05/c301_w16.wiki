@@ -23,17 +23,19 @@
 
 ---
 ## Coding References
-(full references in the code as well)
 
-* http://stackoverflow.com/questions/3438276/change-title-bar-text-in-android, answered by Paresh Mayani on Aug 9 '10, accessed by Hailey Musselman on Mar 13 '16
-* http://stackoverflow.com/questions/32837466/android-add-tablelayout-and-linearlayout-together, answered Sep 29 '15 by Phan Văn Linh, accessed by Hailey Musselman on Mar 12 2016
-* http://stackoverflow.com/questions/10313417/android-edittext-with-multiple-lines-automatic-line-break, answered by Aerrow on Apr 25 '12, accessed by Hailey Musselman on Mar 13 '16
-* http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-line-in-layout, answer by Alex Kucherenko on Apr 23 2012, accessed by Satyen Akolkar on Mar 7 2016
-* http://stackoverflow.com/questions/3188719/how-can-i-set-a-minimum-width-in-characters-for-a-textview, answered by Adrian on Jun 4 '11, accessed by Hailey Musselman on Mar 13 '16
-* http://stackoverflow.com/questions/6513718/how-to-make-a-scrollable-tablelayout, answered by citizen conn, accessed 1/19/16
-* http://developer.android.com/training/improving-layouts/reusing-layouts.html, accessed on Mar 1. 7:41pm by Satyen Akolkar
-* http://developer.android.com/training/appbar/setting-up.html, accessed on Mar 1. 7:46pm by Satyen Akolkar
+| Number | Source | Answered By | Accessed By |
+| ------ | ------ |-------------| ------------|
+| 1 | http://stackoverflow.com/questions/3438276/change-title-bar-text-in-android | Paresh Mayani on Aug 9 '10 | Hailey Musselman on Mar 13 '16 |
+| 2 | http://stackoverflow.com/questions/32837466/android-add-tablelayout-and-linearlayout-together | Phan Văn Linh on Sep 29 '15 | Hailey Musselman on Mar 12 '16 |
+| 3 | http://stackoverflow.com/questions/10313417/android-edittext-with-multiple-lines-automatic-line-break | Aerrow on Apr 25 '12 | Hailey Musselman on Mar 13 '16 |
+| 4 | http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-line-in-layout | Alex Kucherenko on Apr 23 '12 | Satyen Akolkar on Mar 7 '16 |
+| 5 | http://stackoverflow.com/questions/3188719/how-can-i-set-a-minimum-width-in-characters-for-a-textview | Adrian on Jun 4 '11 | Hailey Musselman on Mar 13 '16 |
+| 6 | http://stackoverflow.com/questions/6513718/how-to-make-a-scrollable-tablelayout | citizen conn | date: 1/19/16 |
+| 7 | http://developer.android.com/training/improving-layouts/reusing-layouts.htm |  | Satyen Akolkar on Mar 1 '16 |
+| 8 | http://developer.android.com/training/appbar/setting-up.html |  | Satyen Akolkar on Mar 1 '16 |
 
+Additionally, full references are noted in source code.
 ---
 ## License
 Apache License
