@@ -36,6 +36,7 @@
 | 8 | http://developer.android.com/training/appbar/setting-up.html |  | Satyen Akolkar on Mar 1 '16 |
 
 Additionally, full references are noted in source code.
+
 ---
 ## License
 Apache License
