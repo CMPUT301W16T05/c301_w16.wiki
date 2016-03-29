@@ -34,6 +34,9 @@
 | 6 | http://stackoverflow.com/questions/6513718/how-to-make-a-scrollable-tablelayout | citizen conn | date: 1/19/16 |
 | 7 | http://developer.android.com/training/improving-layouts/reusing-layouts.htm |  | Satyen Akolkar on Mar 1 '16 |
 | 8 | http://developer.android.com/training/appbar/setting-up.html |  | Satyen Akolkar on Mar 1 '16 |
+| 9 | http://developer.android.com/guide/topics/search/search-dialog.html |  | Hailey Musselman on Mar 18 '16 |
+| 10 | http://developer.android.com/training/search/setup.html |  | Hailey Musselman on Mar 18 '16 |
+| 11 | http://stackoverflow.com/questions/19918500/android-searchview-setonactionexpandlistener-on-honeycomb-3-2 | Fenil on Aug 28 '14 | Hailey Musselman on Mar 24 '16 |
 
 Additionally, full references are noted in source code.
 
