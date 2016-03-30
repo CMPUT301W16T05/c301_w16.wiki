@@ -1,6 +1,7 @@
 ## Meeting #7 - Mar 29, 2016
 All here
 
+General notes:
 * A bit confusing to add and edit user in the same activity - maybe revise?
 * Delete photo needs to be implemented.
 * Spamming the save button - disable button after first click will solve it.
@@ -8,6 +9,8 @@ All here
 * Test cases!  Tests are worth A LOT.  If running low on time, test the use cases.
 * Look some more at intent & UI testing (see last meeting's notes).  There is also a good example from last semester.
 * Don't forget to update the UML (all new requirements).
+
+TODOs - see Slack discussion.
 
 ## Meeting #6 - Mar 22, 2016
 All here
