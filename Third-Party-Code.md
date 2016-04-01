@@ -1,3 +1,10 @@
+# [Robotium](https://github.com/RobotiumTech/robotium) 
+
+Robotium is used along with JUnit for UI/activity testing of our application
+
+---
+
+
 # [JEST](https://github.com/searchbox-io/Jest/tree/es_1.0) 
 
 JEST is used to integrate our application with ElasticSearch
