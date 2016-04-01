@@ -26,19 +26,20 @@
 
 | Number | Source | Answered By | Accessed By |
 | ------ | ------ |-------------| ------------|
-| 1 | http://stackoverflow.com/questions/3438276/change-title-bar-text-in-android | Paresh Mayani on Aug 9 '10 | Hailey Musselman on Mar 13 '16 |
-| 2 | http://stackoverflow.com/questions/32837466/android-add-tablelayout-and-linearlayout-together | Phan Văn Linh on Sep 29 '15 | Hailey Musselman on Mar 12 '16 |
-| 3 | http://stackoverflow.com/questions/10313417/android-edittext-with-multiple-lines-automatic-line-break | Aerrow on Apr 25 '12 | Hailey Musselman on Mar 13 '16 |
-| 4 | http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-line-in-layout | Alex Kucherenko on Apr 23 '12 | Satyen Akolkar on Mar 7 '16 |
-| 5 | http://stackoverflow.com/questions/3188719/how-can-i-set-a-minimum-width-in-characters-for-a-textview | Adrian on Jun 4 '11 | Hailey Musselman on Mar 13 '16 |
-| 6 | http://stackoverflow.com/questions/6513718/how-to-make-a-scrollable-tablelayout | citizen conn | date: 1/19/16 |
+| 1 | http://stackoverflow.com/questions/3438276/change-title-bar-text-in-android | Paresh Mayani | Hailey Musselman on Mar 13 '16 |
+| 2 | http://stackoverflow.com/questions/32837466/android-add-tablelayout-and-linearlayout-together | Phan Văn Linh | Hailey Musselman on Mar 12 '16 |
+| 3 | http://stackoverflow.com/questions/10313417/android-edittext-with-multiple-lines-automatic-line-break | Aerrow | Hailey Musselman on Mar 13 '16 |
+| 4 | http://stackoverflow.com/questions/5049852/android-drawing-separator-divider-line-in-layout | Alex Kucherenko | Satyen Akolkar on Mar 7 '16 |
+| 5 | http://stackoverflow.com/questions/3188719/how-can-i-set-a-minimum-width-in-characters-for-a-textview | Adrian | Hailey Musselman on Mar 13 '16 |
+| 6 | http://stackoverflow.com/questions/6513718/how-to-make-a-scrollable-tablelayout | citizen conn | Jan 19 '16 |
 | 7 | http://developer.android.com/training/improving-layouts/reusing-layouts.htm |  | Satyen Akolkar on Mar 1 '16 |
 | 8 | http://developer.android.com/training/appbar/setting-up.html |  | Satyen Akolkar on Mar 1 '16 |
-| 9 | http://stackoverflow.com/questions/2698817/linear-layout-and-weight-in-android | Anke on Dec 23 '10 | Hailey Musselman on Mar 16 '16 |
+| 9 | http://stackoverflow.com/questions/2698817/linear-layout-and-weight-in-android | Anke | Hailey Musselman on Mar 16 '16 |
 | 10 | http://developer.android.com/guide/topics/search/search-dialog.html |  | Hailey Musselman on Mar 18 '16 |
 | 11 | http://developer.android.com/training/search/setup.html |  | Hailey Musselman on Mar 18 '16 |
-| 12 | http://stackoverflow.com/questions/14517551/nullpointerexception-in-android-code | IdleGandalf on Dec 14 '13 | Hailey Musselman on Mar 18 '16 |
-| 13 | http://stackoverflow.com/questions/19918500/android-searchview-setonactionexpandlistener-on-honeycomb-3-2 | Fenil on Aug 28 '14 | Hailey Musselman on Mar 24 '16 |
+| 12 | http://stackoverflow.com/questions/14517551/nullpointerexception-in-android-code | IdleGandalf | Hailey Musselman on Mar 18 '16 |
+| 13 | http://stackoverflow.com/questions/19918500/android-searchview-setonactionexpandlistener-on-honeycomb-3-2 | Fenil | Hailey Musselman on Mar 24 '16 |
+| 14 | http://stackoverflow.com/questions/9570237/android-check-internet-connection | Seshu Vinay | Alex Thompson on Mar 29 '16 |
 
 Additionally, full references are noted in source code.
 
