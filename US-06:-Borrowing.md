@@ -2,7 +2,7 @@
 ###**US 06.01.01 - See Things Being Borrowed from Others**
 
 **_Name_**: seeBorrowed_FromOthers  
-**_Actors_**: Logged-in user (primary), Server, Secondary user  
+**_Actors_**: Logged-in user (primary), Secondary user  
 **_Goal_**: Out of Things involved with the user (primary), view all Things borrowed from other users.  
 **_Precondition_**: User must be logged in. User must be in Items view. User must have borrowed an item.  
 **_Trigger_**: User selects the appropriate button in the Item View to display borrowed items.  
@@ -26,7 +26,7 @@ Wrong items appear in the view.
 ###**US 06.02.01 - See Owned Things Being Borrowed by Others**
 
 **_Name_**: seeBorrowed_FromMe  
-**_Actors_**: Logged-in user (primary), Server, Secondary user  
+**_Actors_**: Logged-in user (primary), Secondary user  
 **_Goal_**: Out of Things involved with the user (primary), view all my Things with status set to borrowed.  
 **_Precondition_**: User must be logged in. User must be in the items view. User must have an item being borrowed.  
 **_Trigger_**: User selects the appropriate button in the Item View to display borrowed items.  
