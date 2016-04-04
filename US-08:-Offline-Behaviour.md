@@ -28,4 +28,4 @@
 
 ---
 ###Tests
-Tests for offline behaviour can be found here: [Offline Behaviour Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/OfflineBehaviourTest.java)
+Tests for offline behaviour can be found here: [TestUseCaseOfflineBehaviour] (https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/TestUseCaseOfflineBehaviour.java)
