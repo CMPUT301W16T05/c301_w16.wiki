@@ -40,6 +40,7 @@
 | 12 | http://stackoverflow.com/questions/14517551/nullpointerexception-in-android-code | IdleGandalf | Hailey Musselman on Mar 18 '16 |
 | 13 | http://stackoverflow.com/questions/19918500/android-searchview-setonactionexpandlistener-on-honeycomb-3-2 | Fenil | Hailey Musselman on Mar 24 '16 |
 | 14 | http://stackoverflow.com/questions/9570237/android-check-internet-connection | Seshu Vinay | Alex Thompson on Mar 29 '16 |
+| 15 | http://stackoverflow.com/questions/11555366/enable-disable-data-connection-in-android-programmatically | Tobias Moe Thorstensen | Hailey Musselman on April 3 '16 |
 
 Additionally, full references are noted in source code.
 
