@@ -25,7 +25,7 @@
 	User offline.
 
 ---
-###US 11.01.02 - View Message from Other User
+###US 11.02.01 - View Message from Other User
 
 **_Name_:** 
 	ViewMessage
@@ -50,7 +50,7 @@
 **_Exceptions_:**
 
 ---
-###US 11.01.03 - Delete Message from Mailbox
+###US 11.03.01 - Delete Message from Mailbox
 
 **_Name_:** 
 	DeleteMessage
