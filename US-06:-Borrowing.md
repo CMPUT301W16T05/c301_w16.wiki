@@ -45,4 +45,4 @@ Wrong items exist in the view.
 
 ---
 ###Tests
-Tests for borrowing can be found here: [Borrowing Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/BorrowTest.java)
+Tests for borrowing can be found here: [Borrowing Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/BorrowTest.java) and [TestUseCaseBorrowing] (https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/TestUseCaseBorrowing.java)
