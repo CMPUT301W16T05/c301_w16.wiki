@@ -72,3 +72,7 @@
 	Message no longer exists in User's mailbox.
 
 **_Exceptions_:**
+
+---
+###Tests
+Tests for returning can be found here: [TestUseCaseMailbox] (https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/TestUseCaseMailbox)
