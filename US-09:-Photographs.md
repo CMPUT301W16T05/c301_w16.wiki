@@ -109,4 +109,4 @@
 
 ---
 ###Tests
-Tests for photographs can be found here: [ADD TESTS](https://github.com/CMPUT301W16T05/c301_w16/)
+Tests for photographs can be found here: [TestUseCasePhotograph] (https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/TestUseCasePhotograph.java)
