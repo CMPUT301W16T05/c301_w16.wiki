@@ -129,4 +129,4 @@ one bid placed on it.
 
 ---
 ###Tests
-Tests for bidding can be found here: [Bidding Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/BiddingTest.java)
+Tests for bidding can be found here: [Bidding Tests](https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/BiddingTest.java) and [TestUseCaseBidding] (https://github.com/CMPUT301W16T05/c301_w16/blob/master/app/src/androidTest/java/com/example/c301_w16_g5/c301_w16_g5/TestUseCaseBidding.java)
